@@ -1,0 +1,83 @@
+:root {
+  --mint: #2FE39B;
+  --mint-light: #7CF5C4;
+  --emerald: #0E9F6E;
+  --deep: #06332A;
+  --ink: #0B1F1A;
+  --sub: #5B716A;
+  --bg: #F3F7F5;
+  --card: #FFFFFF;
+  --line: #E4ECE8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+}
+header {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 20px;
+}
+.brand img { border-radius: 12px; }
+nav { display: flex; gap: 18px; }
+nav a { color: var(--sub); text-decoration: none; font-weight: 600; font-size: 15px; }
+nav a:hover { color: var(--emerald); }
+main {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 12px 20px 64px;
+}
+.hero {
+  background: linear-gradient(160deg, #0F5A47 0%, #06332A 65%, #031512 100%);
+  color: #fff;
+  border-radius: 26px;
+  padding: 44px 32px;
+  text-align: center;
+}
+.hero h1 { font-size: 38px; line-height: 1.15; margin: 16px 0 12px; letter-spacing: -0.02em; }
+.hero h1 span { color: var(--mint-light); }
+.hero p { max-width: 540px; margin: 0 auto; color: rgba(255,255,255,0.8); font-size: 17px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 24px; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 22px;
+}
+.card h2, .card h3 { margin-top: 0; color: var(--ink); }
+.legal {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 32px;
+}
+.legal h1 { margin-top: 0; font-size: 32px; }
+.legal h2 { margin-top: 28px; font-size: 20px; color: var(--deep); }
+.updated { color: var(--sub); font-size: 14px; margin-top: -6px; }
+a { color: var(--emerald); }
+footer {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+  text-align: center;
+  color: var(--sub);
+  font-size: 14px;
+}
+footer a { margin: 0 10px; color: var(--sub); text-decoration: none; }
+footer a:hover { color: var(--emerald); }
